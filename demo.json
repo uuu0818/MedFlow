@@ -1,0 +1,5 @@
+[
+  {"id":"DEMO-1","title":"[虚构] Example abstract for testing citation display","abstract":"This synthetic abstract is only used to verify the rendering and export pipeline. It contains no clinical findings.","year":"Demo","journal":"Synthetic fixture","url":""},
+  {"id":"DEMO-2","title":"[虚构] Example record without an abstract","abstract":"","year":"Demo","journal":"Synthetic fixture","url":""},
+  {"id":"DEMO-1","title":"[虚构] Duplicate record","abstract":"Duplicate fixture.","year":"Demo","journal":"Synthetic fixture","url":""}
+]
